@@ -1,0 +1,35 @@
+{
+  "name": "campus-vote",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@tanstack/react-query": "^5.17.19",
+    "axios": "^1.15.2",
+    "ethers": "^6.16.0",
+    "lucide-react": "^0.303.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-hot-toast": "^2.4.1",
+    "react-query": "^3.39.3",
+    "recharts": "^3.8.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.2.4",
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "@vitejs/plugin-react": "^4.2.1",
+    "autoprefixer": "^10.5.0",
+    "postcss": "^8.5.10",
+    "tailwindcss": "^4.2.4",
+    "typescript": "^5.3.3",
+    "vite": "^8.0.10"
+  },
+  "scripts": {
+    "build": "npx tsc && npx vite build",
+    "build:css": "npx @tailwindcss/cli -i ./src/index.css -o ./dist/output.css",
+    "dev": "vite",
+    "preview": "npx vite preview",
+    "start": "npx serve .",
+    "watch:css": "npx @tailwindcss/cli -i ./src/index.css -o ./dist/output.css --watch"
+  }
+}
